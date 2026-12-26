@@ -2,12 +2,16 @@
 
 **SAP ABAP Developer | SAP Gen AI Enthusiast**
 
-ABAP developer with 3+ years of experience in ECC, focused on the SD and FI
-modules. I turn business requirements into reliable, maintainable solutions,
-and I enjoy debugging and performance tuning.
+ABAP developer with 4 years of experience across SAP SD and FI, building
+reliable, maintainable solutions from customer requirements.
 
 - 🔭 Currently working in ABAP while exploring AI solutions for business workflows
 - 📚 I like sharing what I learn and working with like-minded people
+
+## 💼 Experience
+**Tata Consultancy Services (TCS)**
+- SAP BTP Intern
+- ABAP Developer
 
 ## 🛠️ Skills
 - **ABAP development:** ABAP, OO ABAP, RAP, ALV Reports, BAdIs, Customer Exits, Enhancements
