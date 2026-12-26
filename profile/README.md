@@ -1,10 +1,10 @@
 # Hi, I'm Boyapati Venkata Sai Akash 👋
 
-**SAP ABAP Developer at Tata Consultancy Services | ABAP Cloud · CDS · AMDP · OData**
+**SAP ABAP Developer | SAP Gen AI Enthusiast**
 
-I've been building SAP solutions for 3+ years, with experience in ECC development
-across the SD and FI modules. I enjoy debugging, tuning performance and turning
-customer requirements into reliable, maintainable solutions.
+ABAP developer with 3+ years of experience in ECC, focused on the SD and FI
+modules. I turn business requirements into reliable, maintainable solutions,
+and I enjoy debugging and performance tuning.
 
 - 🔭 Currently working in ABAP while exploring AI solutions for business workflows
 - 📚 I like sharing what I learn and working with like-minded people
